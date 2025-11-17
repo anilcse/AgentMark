@@ -1,0 +1,13 @@
+{
+  "timestamp": "2025-11-17T14:05:14.065810",
+  "count": 1,
+  "markets": [
+    {
+      "question": "Test Market 1",
+      "answer1": "Yes",
+      "answer2": "No",
+      "gm_reward_per_100": 1.5,
+      "spread": 0.05
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "timestamp": "2025-11-17T14:06:59.785183",
+  "parameters": {
+    "conservative": {
+      "stop_loss_threshold": -2.0,
+      "take_profit_threshold": 3.0,
+      "volatility_threshold": 12.0,
+      "spread_threshold": 0.05,
+      "sleep_period": 4
+    },
+    "moderate": {
+      "stop_loss_threshold": -3.0,
+      "take_profit_threshold": 2.5,
+      "volatility_threshold": 15.0,
+      "spread_threshold": 0.06,
+      "sleep_period": 3
+    },
+    "aggressive": {
+      "stop_loss_threshold": -4.0,
+      "take_profit_threshold": 2.0,
+      "volatility_threshold": 20.0,
+      "spread_threshold": 0.08,
+      "sleep_period": 2
+    }
+  }
+}
