@@ -1,5 +1,8 @@
 output.txt
-data/
+
+# Android (Gruha AI) — machine-specific SDK path
+gruha-ai-android/local.properties
+/data/
 credentials.json
 */credentials.json
 .env
